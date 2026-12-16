@@ -1,73 +1,55 @@
 {
-  "generated_at": "2026-12-15T23:58:17.097631+00:00",
-  "n_experiment_records": 27216,
+  "generated_at": "2026-12-16T14:55:28.058243+00:00",
+  "n_experiment_records": 27552,
   "n_location_horizon_pairs_tracked": 336,
   "alerts": [
     {
       "type": "cumulative_drift",
       "location": "R K Puram",
       "horizon": 72,
-      "detail": "MAE drifted from 61.59 to 79.47 over the last 7 runs (29% worse) - no single run tripped the promotion gate, but the trend is real."
-    },
-    {
-      "type": "cumulative_drift",
-      "location": "R K Puram",
-      "horizon": 144,
-      "detail": "MAE drifted from 72.63 to 93.17 over the last 7 runs (28% worse) - no single run tripped the promotion gate, but the trend is real."
+      "detail": "MAE drifted from 60.62 to 79.46 over the last 7 runs (31% worse) - no single run tripped the promotion gate, but the trend is real."
     },
     {
       "type": "cumulative_drift",
       "location": "Hyderabad",
       "horizon": 144,
-      "detail": "MAE drifted from 24.84 to 31.41 over the last 7 runs (26% worse) - no single run tripped the promotion gate, but the trend is real."
+      "detail": "MAE drifted from 24.79 to 31.40 over the last 7 runs (27% worse) - no single run tripped the promotion gate, but the trend is real."
     },
     {
       "type": "cumulative_drift",
-      "location": "Lucknow",
-      "horizon": 96,
-      "detail": "MAE drifted from 40.46 to 54.47 over the last 7 runs (35% worse) - no single run tripped the promotion gate, but the trend is real."
-    },
-    {
-      "type": "cumulative_drift",
-      "location": "Indore",
-      "horizon": 96,
-      "detail": "MAE drifted from 26.54 to 33.91 over the last 7 runs (28% worse) - no single run tripped the promotion gate, but the trend is real."
-    },
-    {
-      "type": "cumulative_drift",
-      "location": "Indore",
-      "horizon": 144,
-      "detail": "MAE drifted from 24.18 to 31.70 over the last 7 runs (31% worse) - no single run tripped the promotion gate, but the trend is real."
-    },
-    {
-      "type": "cumulative_drift",
-      "location": "Guwahati",
-      "horizon": 96,
-      "detail": "MAE drifted from 20.45 to 26.12 over the last 7 runs (28% worse) - no single run tripped the promotion gate, but the trend is real."
-    },
-    {
-      "type": "cumulative_drift",
-      "location": "Guwahati",
-      "horizon": 120,
-      "detail": "MAE drifted from 18.86 to 23.62 over the last 7 runs (25% worse) - no single run tripped the promotion gate, but the trend is real."
-    },
-    {
-      "type": "cumulative_drift",
-      "location": "Guwahati",
+      "location": "Pune",
       "horizon": 168,
-      "detail": "MAE drifted from 20.16 to 25.66 over the last 7 runs (27% worse) - no single run tripped the promotion gate, but the trend is real."
+      "detail": "MAE drifted from 23.49 to 29.52 over the last 7 runs (26% worse) - no single run tripped the promotion gate, but the trend is real."
+    },
+    {
+      "type": "cumulative_drift",
+      "location": "Ahmedabad",
+      "horizon": 24,
+      "detail": "MAE drifted from 17.64 to 22.43 over the last 7 runs (27% worse) - no single run tripped the promotion gate, but the trend is real."
+    },
+    {
+      "type": "cumulative_drift",
+      "location": "Shimla",
+      "horizon": 120,
+      "detail": "MAE drifted from 16.27 to 21.13 over the last 7 runs (30% worse) - no single run tripped the promotion gate, but the trend is real."
     },
     {
       "type": "cumulative_drift",
       "location": "Shimla",
       "horizon": 168,
-      "detail": "MAE drifted from 18.53 to 26.33 over the last 7 runs (42% worse) - no single run tripped the promotion gate, but the trend is real."
+      "detail": "MAE drifted from 19.35 to 26.34 over the last 7 runs (36% worse) - no single run tripped the promotion gate, but the trend is real."
     },
     {
       "type": "cumulative_drift",
       "location": "Srinagar",
-      "horizon": 24,
-      "detail": "MAE drifted from 17.24 to 21.57 over the last 7 runs (25% worse) - no single run tripped the promotion gate, but the trend is real."
+      "horizon": 96,
+      "detail": "MAE drifted from 18.87 to 26.19 over the last 7 runs (39% worse) - no single run tripped the promotion gate, but the trend is real."
+    },
+    {
+      "type": "cumulative_drift",
+      "location": "Srinagar",
+      "horizon": 120,
+      "detail": "MAE drifted from 20.95 to 26.70 over the last 7 runs (27% worse) - no single run tripped the promotion gate, but the trend is real."
     },
     {
       "type": "repeated_rejections",
@@ -222,12 +204,6 @@
     {
       "type": "repeated_rejections",
       "location": "Rohini",
-      "horizon": 48,
-      "detail": "The last 3 training runs were all rejected by the promotion gate - the model has stopped beating its baseline/previous version repeatedly, not just once."
-    },
-    {
-      "type": "repeated_rejections",
-      "location": "ITO",
       "horizon": 48,
       "detail": "The last 3 training runs were all rejected by the promotion gate - the model has stopped beating its baseline/previous version repeatedly, not just once."
     },
