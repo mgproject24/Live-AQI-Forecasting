@@ -1,6 +1,28 @@
 {
   "IGI Airport|24": {
-    "mae": 47.422823716315676,
+    "mae": 67.82967375865958,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "IGI Airport|48": {
+    "mae": 86.17387671576606,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "IGI Airport|72": {
+    "mae": 69.19615259678089,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -10,30 +32,8 @@
       "n_jobs": -1
     }
   },
-  "IGI Airport|48": {
-    "mae": 60.72928829804802,
-    "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
-      "n_jobs": -1
-    }
-  },
-  "IGI Airport|72": {
-    "mae": 59.33087539449116,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "IGI Airport|96": {
-    "mae": 76.10852689122308,
+    "mae": 70.12724468392386,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -44,7 +44,7 @@
     }
   },
   "IGI Airport|120": {
-    "mae": 79.10989061083112,
+    "mae": 63.26236006869135,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -55,7 +55,7 @@
     }
   },
   "IGI Airport|144": {
-    "mae": 91.99892069498698,
+    "mae": 55.34968886893135,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -66,40 +66,7 @@
     }
   },
   "IGI Airport|168": {
-    "mae": 105.85342160135596,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Anand Vihar|24": {
-    "mae": 21.607521234042405,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Anand Vihar|48": {
-    "mae": 32.54703400281011,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Anand Vihar|72": {
-    "mae": 33.59563638010333,
+    "mae": 64.85686982253502,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -109,8 +76,8 @@
       "n_jobs": -1
     }
   },
-  "Anand Vihar|96": {
-    "mae": 35.76425484200201,
+  "Anand Vihar|24": {
+    "mae": 28.541531759862742,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -120,8 +87,41 @@
       "n_jobs": -1
     }
   },
+  "Anand Vihar|48": {
+    "mae": 39.99553458743625,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Anand Vihar|72": {
+    "mae": 37.775335171910555,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Anand Vihar|96": {
+    "mae": 35.41549672301387,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Anand Vihar|120": {
-    "mae": 34.36129082271031,
+    "mae": 37.03134302674205,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -132,7 +132,18 @@
     }
   },
   "Anand Vihar|144": {
-    "mae": 38.700805737378,
+    "mae": 42.675916216169085,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Anand Vihar|168": {
+    "mae": 40.08422039514301,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -142,19 +153,8 @@
       "n_jobs": -1
     }
   },
-  "Anand Vihar|168": {
-    "mae": 38.81458683993522,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Connaught Place|24": {
-    "mae": 21.691923854662026,
+    "mae": 29.22304728808324,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -165,7 +165,7 @@
     }
   },
   "Connaught Place|48": {
-    "mae": 32.61065032336177,
+    "mae": 40.41935766855876,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -176,29 +176,29 @@
     }
   },
   "Connaught Place|72": {
-    "mae": 33.80899028162803,
+    "mae": 37.419005740724025,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
+      "n_estimators": 800,
       "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Connaught Place|96": {
-    "mae": 35.93358186800805,
+    "mae": 36.026270193180565,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Connaught Place|120": {
-    "mae": 34.22341466631208,
+    "mae": 36.67342189108008,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -209,29 +209,7 @@
     }
   },
   "Connaught Place|144": {
-    "mae": 38.76328836160379,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Connaught Place|168": {
-    "mae": 38.85780602769189,
-    "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
-      "n_jobs": -1
-    }
-  },
-  "Dwarka|24": {
-    "mae": 46.803760482124666,
+    "mae": 41.85573386928014,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -241,19 +219,41 @@
       "n_jobs": -1
     }
   },
-  "Dwarka|48": {
-    "mae": 61.301896235963696,
+  "Connaught Place|168": {
+    "mae": 40.20045988587127,
     "params": {
-      "n_estimators": 800,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
       "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Dwarka|24": {
+    "mae": 69.55214834476702,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Dwarka|48": {
+    "mae": 84.9322541978624,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Dwarka|72": {
-    "mae": 58.9443021086304,
+    "mae": 70.1250493068321,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -264,7 +264,7 @@
     }
   },
   "Dwarka|96": {
-    "mae": 76.15729859481903,
+    "mae": 71.9898213647117,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -275,7 +275,7 @@
     }
   },
   "Dwarka|120": {
-    "mae": 78.29021453857422,
+    "mae": 63.61650370741027,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -286,7 +286,7 @@
     }
   },
   "Dwarka|144": {
-    "mae": 91.17355125816735,
+    "mae": 54.958299194335936,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -297,18 +297,18 @@
     }
   },
   "Dwarka|168": {
-    "mae": 108.00527993746755,
+    "mae": 64.27772087886416,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Okhla Phase III|24": {
-    "mae": 47.761086147142485,
+    "mae": 69.83029459326308,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -319,29 +319,29 @@
     }
   },
   "Okhla Phase III|48": {
-    "mae": 60.86203349922558,
+    "mae": 88.16774695502387,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Okhla Phase III|72": {
-    "mae": 60.040850149920956,
+    "mae": 70.33054991649979,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Okhla Phase III|96": {
-    "mae": 77.07045979697324,
+    "mae": 72.79389685402454,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -352,7 +352,7 @@
     }
   },
   "Okhla Phase III|120": {
-    "mae": 80.71084997086298,
+    "mae": 63.165828819382966,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -363,7 +363,7 @@
     }
   },
   "Okhla Phase III|144": {
-    "mae": 94.2716079941025,
+    "mae": 55.64747950962611,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -374,18 +374,18 @@
     }
   },
   "Okhla Phase III|168": {
-    "mae": 107.06732330783257,
+    "mae": 64.8313537071491,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Rohini|24": {
-    "mae": 21.98773167264634,
+    "mae": 29.341984920607093,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -396,7 +396,7 @@
     }
   },
   "Rohini|48": {
-    "mae": 31.890440439830364,
+    "mae": 39.559554778205026,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -407,7 +407,7 @@
     }
   },
   "Rohini|72": {
-    "mae": 33.76500235191189,
+    "mae": 37.60607793898809,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -418,7 +418,7 @@
     }
   },
   "Rohini|96": {
-    "mae": 35.98235250168298,
+    "mae": 35.186468806736904,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -429,7 +429,7 @@
     }
   },
   "Rohini|120": {
-    "mae": 34.69178623017811,
+    "mae": 37.568900556267145,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -440,7 +440,7 @@
     }
   },
   "Rohini|144": {
-    "mae": 38.65300374074026,
+    "mae": 41.924939923967635,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -451,7 +451,7 @@
     }
   },
   "Rohini|168": {
-    "mae": 38.74540904987255,
+    "mae": 39.868721157380904,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -462,7 +462,7 @@
     }
   },
   "ITO|24": {
-    "mae": 22.501501857599564,
+    "mae": 29.35697084668657,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -473,7 +473,18 @@
     }
   },
   "ITO|48": {
-    "mae": 34.045359906696135,
+    "mae": 39.22337962034404,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "ITO|72": {
+    "mae": 38.85859719848632,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -483,30 +494,19 @@
       "n_jobs": -1
     }
   },
-  "ITO|72": {
-    "mae": 33.00666660159916,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "ITO|96": {
-    "mae": 36.60439953760798,
+    "mae": 36.27641847983174,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "ITO|120": {
-    "mae": 38.28850277144134,
+    "mae": 40.9969654912534,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -517,29 +517,29 @@
     }
   },
   "ITO|144": {
-    "mae": 42.31905087430053,
+    "mae": 48.67181147361288,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "ITO|168": {
-    "mae": 39.945759662581075,
+    "mae": 45.12633289773443,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Punjabi Bagh|24": {
-    "mae": 23.6315552847726,
+    "mae": 29.38953183960307,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -550,18 +550,7 @@
     }
   },
   "Punjabi Bagh|48": {
-    "mae": 33.69673599380631,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Punjabi Bagh|72": {
-    "mae": 36.46879425509819,
+    "mae": 39.710395302908765,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -571,8 +560,19 @@
       "n_jobs": -1
     }
   },
+  "Punjabi Bagh|72": {
+    "mae": 39.29245695793766,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
   "Punjabi Bagh|96": {
-    "mae": 37.32589517146983,
+    "mae": 38.780418316385024,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -583,29 +583,7 @@
     }
   },
   "Punjabi Bagh|120": {
-    "mae": 39.670643919962316,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Punjabi Bagh|144": {
-    "mae": 41.796237997361175,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Punjabi Bagh|168": {
-    "mae": 40.99824779664987,
+    "mae": 43.092847017783114,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -615,8 +593,8 @@
       "n_jobs": -1
     }
   },
-  "R K Puram|24": {
-    "mae": 67.05263143266951,
+  "Punjabi Bagh|144": {
+    "mae": 46.26220626607319,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -626,8 +604,30 @@
       "n_jobs": -1
     }
   },
+  "Punjabi Bagh|168": {
+    "mae": 44.572476191774626,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "R K Puram|24": {
+    "mae": 48.82010689105934,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
   "R K Puram|48": {
-    "mae": 90.3861615796705,
+    "mae": 79.68452724783762,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -638,7 +638,7 @@
     }
   },
   "R K Puram|72": {
-    "mae": 107.66824658903832,
+    "mae": 69.66452943648416,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -649,7 +649,7 @@
     }
   },
   "R K Puram|96": {
-    "mae": 115.9262554783227,
+    "mae": 80.18468824303667,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -660,7 +660,18 @@
     }
   },
   "R K Puram|120": {
-    "mae": 67.18941242241422,
+    "mae": 63.0692630289595,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "R K Puram|144": {
+    "mae": 58.063907755295205,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -670,30 +681,19 @@
       "n_jobs": -1
     }
   },
-  "R K Puram|144": {
-    "mae": 59.37662902643651,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "R K Puram|168": {
-    "mae": 63.335663982640924,
+    "mae": 60.668745959580995,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Jahangirpuri|24": {
-    "mae": 23.010243097941082,
+    "mae": 30.45407551080408,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -704,7 +704,7 @@
     }
   },
   "Jahangirpuri|48": {
-    "mae": 31.784202039563972,
+    "mae": 39.52865170486926,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -715,18 +715,18 @@
     }
   },
   "Jahangirpuri|72": {
-    "mae": 34.345561490246176,
+    "mae": 36.900705278669086,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
+      "n_estimators": 800,
       "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Jahangirpuri|96": {
-    "mae": 35.130532577189996,
+    "mae": 36.26597361948298,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -737,7 +737,7 @@
     }
   },
   "Jahangirpuri|120": {
-    "mae": 34.80231043341701,
+    "mae": 37.61465527520663,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -748,18 +748,29 @@
     }
   },
   "Jahangirpuri|144": {
-    "mae": 36.72095578982506,
+    "mae": 42.54924698098408,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Jahangirpuri|168": {
-    "mae": 35.74540314005914,
+    "mae": 41.21184885243167,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Mumbai|24": {
+    "mae": 22.09317274761467,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -769,41 +780,30 @@
       "n_jobs": -1
     }
   },
-  "Mumbai|24": {
-    "mae": 23.261697551182337,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Mumbai|48": {
-    "mae": 29.199260228245826,
+    "mae": 29.195536327093418,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Mumbai|72": {
-    "mae": 30.156277373622192,
+    "mae": 29.096341050447894,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Mumbai|96": {
-    "mae": 31.911253806812784,
+    "mae": 29.3690132359096,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -814,51 +814,51 @@
     }
   },
   "Mumbai|120": {
-    "mae": 28.21927578697906,
+    "mae": 27.343185433574103,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Mumbai|144": {
-    "mae": 31.231114743079672,
+    "mae": 26.13462071957796,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Mumbai|168": {
-    "mae": 31.670929862999838,
+    "mae": 26.916240320678355,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Bengaluru|24": {
-    "mae": 15.657905229585262,
+    "mae": 15.93704510643369,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Bengaluru|48": {
-    "mae": 22.600978794887926,
+    "mae": 20.66205868143431,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -869,18 +869,18 @@
     }
   },
   "Bengaluru|72": {
-    "mae": 25.220654968988327,
+    "mae": 22.636789387819114,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Bengaluru|96": {
-    "mae": 26.878631030475056,
+    "mae": 22.533622453962053,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -891,7 +891,7 @@
     }
   },
   "Bengaluru|120": {
-    "mae": 30.706396004944764,
+    "mae": 21.01699375284129,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -902,7 +902,18 @@
     }
   },
   "Bengaluru|144": {
-    "mae": 29.00682400874454,
+    "mae": 20.276034192071446,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Bengaluru|168": {
+    "mae": 18.994673448123315,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -912,19 +923,8 @@
       "n_jobs": -1
     }
   },
-  "Bengaluru|168": {
-    "mae": 24.766054464702954,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Chennai|24": {
-    "mae": 22.427782450253662,
+    "mae": 21.88595870095475,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -935,7 +935,7 @@
     }
   },
   "Chennai|48": {
-    "mae": 33.424182721425794,
+    "mae": 33.77581463880942,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -946,7 +946,7 @@
     }
   },
   "Chennai|72": {
-    "mae": 37.51804363614036,
+    "mae": 39.51591353808179,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -957,7 +957,7 @@
     }
   },
   "Chennai|96": {
-    "mae": 38.580970103175076,
+    "mae": 37.76902064296177,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -968,18 +968,18 @@
     }
   },
   "Chennai|120": {
-    "mae": 39.456370173336154,
+    "mae": 35.956831935356405,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Chennai|144": {
-    "mae": 40.3764566763556,
+    "mae": 33.635286024895265,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -990,7 +990,7 @@
     }
   },
   "Chennai|168": {
-    "mae": 42.01546145246073,
+    "mae": 37.572751457281086,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1001,18 +1001,18 @@
     }
   },
   "Kolkata|24": {
-    "mae": 22.515122818037913,
+    "mae": 26.029088222813538,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kolkata|48": {
-    "mae": 39.40285280216375,
+    "mae": 39.10442848742848,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1023,7 +1023,7 @@
     }
   },
   "Kolkata|72": {
-    "mae": 45.318678138369606,
+    "mae": 41.124935990892794,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1034,7 +1034,7 @@
     }
   },
   "Kolkata|96": {
-    "mae": 42.340638331966,
+    "mae": 41.17178085327148,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1045,7 +1045,7 @@
     }
   },
   "Kolkata|120": {
-    "mae": 39.38873241920126,
+    "mae": 47.525177681583095,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1056,7 +1056,7 @@
     }
   },
   "Kolkata|144": {
-    "mae": 39.83924596954624,
+    "mae": 47.24600416100544,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1067,7 +1067,7 @@
     }
   },
   "Kolkata|168": {
-    "mae": 38.68848940375393,
+    "mae": 47.611786927426174,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -1078,7 +1078,18 @@
     }
   },
   "Hyderabad|24": {
-    "mae": 21.90903480393546,
+    "mae": 19.533233037413687,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Hyderabad|48": {
+    "mae": 23.75337736075265,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1088,52 +1099,41 @@
       "n_jobs": -1
     }
   },
-  "Hyderabad|48": {
-    "mae": 30.298892945069092,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Hyderabad|72": {
-    "mae": 30.957265790495626,
+    "mae": 25.543674089716767,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Hyderabad|96": {
-    "mae": 29.7549334842021,
+    "mae": 25.861812549535777,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Hyderabad|120": {
-    "mae": 27.77771750140044,
+    "mae": 24.435210592197606,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Hyderabad|144": {
-    "mae": 25.310347519391847,
+    "mae": 21.935100767969036,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1144,7 +1144,7 @@
     }
   },
   "Hyderabad|168": {
-    "mae": 22.002319839810287,
+    "mae": 21.993821337096087,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1155,62 +1155,62 @@
     }
   },
   "Pune|24": {
-    "mae": 20.276802058513564,
+    "mae": 22.520848818653437,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Pune|48": {
-    "mae": 29.298069970847585,
+    "mae": 29.147952781999617,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Pune|72": {
-    "mae": 28.779149568648563,
+    "mae": 26.421722040365506,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Pune|96": {
-    "mae": 28.182578522736605,
+    "mae": 23.70118367658343,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Pune|120": {
-    "mae": 30.56857025054286,
+    "mae": 23.6834648483101,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Pune|144": {
-    "mae": 33.27542327602584,
+    "mae": 23.512715272765227,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1221,51 +1221,51 @@
     }
   },
   "Pune|168": {
-    "mae": 30.00626380311931,
+    "mae": 23.97089951406762,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ahmedabad|24": {
-    "mae": 19.112532777310815,
+    "mae": 18.43536370969286,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ahmedabad|48": {
-    "mae": 24.63998748508431,
+    "mae": 27.163952288560466,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ahmedabad|72": {
-    "mae": 27.08343042192005,
+    "mae": 28.42644633436338,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ahmedabad|96": {
-    "mae": 26.168721567331488,
+    "mae": 26.650429412841795,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1276,29 +1276,29 @@
     }
   },
   "Ahmedabad|120": {
-    "mae": 28.68823780624528,
+    "mae": 25.786812012771083,
     "params": {
-      "n_estimators": 800,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
       "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ahmedabad|144": {
-    "mae": 31.889127982930933,
+    "mae": 25.516727936233302,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ahmedabad|168": {
-    "mae": 33.03139192078011,
+    "mae": 26.616916529708284,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1309,7 +1309,18 @@
     }
   },
   "Jaipur|24": {
-    "mae": 19.505213160808484,
+    "mae": 18.315507921918766,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Jaipur|48": {
+    "mae": 26.5154331218021,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1319,30 +1330,8 @@
       "n_jobs": -1
     }
   },
-  "Jaipur|48": {
-    "mae": 26.492795413767794,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Jaipur|72": {
-    "mae": 27.150511187598816,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Jaipur|96": {
-    "mae": 26.33939673850486,
+    "mae": 29.395329829315962,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1352,19 +1341,30 @@
       "n_jobs": -1
     }
   },
-  "Jaipur|120": {
-    "mae": 28.182344034431207,
+  "Jaipur|96": {
+    "mae": 27.375655670166015,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Jaipur|120": {
+    "mae": 28.476614653927157,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Jaipur|144": {
-    "mae": 31.614411416097248,
+    "mae": 29.93008345894192,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1375,18 +1375,18 @@
     }
   },
   "Jaipur|168": {
-    "mae": 31.11115482306919,
+    "mae": 30.574038224734647,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Lucknow|24": {
-    "mae": 28.871236721721214,
+    "mae": 32.945792908227745,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1397,7 +1397,29 @@
     }
   },
   "Lucknow|48": {
-    "mae": 41.485082222300875,
+    "mae": 45.96162962147888,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Lucknow|72": {
+    "mae": 47.95843259903257,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Lucknow|96": {
+    "mae": 41.97120275006976,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1407,63 +1429,41 @@
       "n_jobs": -1
     }
   },
-  "Lucknow|72": {
-    "mae": 41.65570842197963,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Lucknow|96": {
-    "mae": 51.48298169843427,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Lucknow|120": {
-    "mae": 50.01580756149984,
+    "mae": 43.34095780383581,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Lucknow|144": {
-    "mae": 53.87190717331907,
+    "mae": 43.45852732782779,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Lucknow|168": {
-    "mae": 52.72155281020089,
+    "mae": 42.31407242711015,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kanpur|24": {
-    "mae": 25.09842514082833,
+    "mae": 30.719131594375824,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1474,18 +1474,18 @@
     }
   },
   "Kanpur|48": {
-    "mae": 34.815725130160175,
+    "mae": 42.16683708817696,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kanpur|72": {
-    "mae": 34.97304957707723,
+    "mae": 44.73425783865793,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1496,18 +1496,29 @@
     }
   },
   "Kanpur|96": {
-    "mae": 40.972673263778915,
+    "mae": 40.72873840770502,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kanpur|120": {
-    "mae": 46.54334422223878,
+    "mae": 42.46220245361328,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
+  "Kanpur|144": {
+    "mae": 43.59718325423082,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1517,19 +1528,8 @@
       "n_jobs": -1
     }
   },
-  "Kanpur|144": {
-    "mae": 44.54695507849603,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Kanpur|168": {
-    "mae": 47.987042826085,
+    "mae": 47.624599441125596,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1540,7 +1540,7 @@
     }
   },
   "Nagpur|24": {
-    "mae": 24.225693647395932,
+    "mae": 20.880460325429137,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1551,7 +1551,7 @@
     }
   },
   "Nagpur|48": {
-    "mae": 29.862342484792077,
+    "mae": 25.43725194309656,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1562,18 +1562,7 @@
     }
   },
   "Nagpur|72": {
-    "mae": 32.44512087160403,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Nagpur|96": {
-    "mae": 31.27026875660139,
+    "mae": 24.48143035888672,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1583,8 +1572,19 @@
       "n_jobs": -1
     }
   },
+  "Nagpur|96": {
+    "mae": 24.317320058537625,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Nagpur|120": {
-    "mae": 33.822921189421216,
+    "mae": 26.776585644708167,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1595,29 +1595,29 @@
     }
   },
   "Nagpur|144": {
-    "mae": 33.467183736789444,
+    "mae": 25.480960696918277,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Nagpur|168": {
-    "mae": 30.84064983320825,
+    "mae": 26.68711755702223,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Indore|24": {
-    "mae": 21.5726687504695,
+    "mae": 21.150451690244005,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1628,7 +1628,7 @@
     }
   },
   "Indore|48": {
-    "mae": 26.856406438918345,
+    "mae": 24.45983214553963,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1639,62 +1639,51 @@
     }
   },
   "Indore|72": {
-    "mae": 26.848775731908667,
+    "mae": 27.55005072021485,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Indore|96": {
-    "mae": 31.542413173341316,
+    "mae": 27.952967915589785,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Indore|120": {
-    "mae": 34.260719883695565,
+    "mae": 27.657107880080957,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Indore|144": {
-    "mae": 30.43072545806323,
-    "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
-      "n_jobs": -1
-    }
-  },
-  "Indore|168": {
-    "mae": 30.368378010502568,
+    "mae": 23.752648369702932,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
-  "Bhopal|24": {
-    "mae": 19.816886630989394,
+  "Indore|168": {
+    "mae": 21.107358841882075,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1704,8 +1693,19 @@
       "n_jobs": -1
     }
   },
+  "Bhopal|24": {
+    "mae": 20.938803268217704,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
   "Bhopal|48": {
-    "mae": 24.866025234404063,
+    "mae": 25.600338589503473,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1716,7 +1716,40 @@
     }
   },
   "Bhopal|72": {
-    "mae": 26.07731613067535,
+    "mae": 25.01595710536412,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Bhopal|96": {
+    "mae": 21.977324295043946,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Bhopal|120": {
+    "mae": 25.07186831709268,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Bhopal|144": {
+    "mae": 24.20497001447761,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1726,52 +1759,19 @@
       "n_jobs": -1
     }
   },
-  "Bhopal|96": {
-    "mae": 30.524302836991513,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Bhopal|120": {
-    "mae": 32.168666034918786,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Bhopal|144": {
-    "mae": 25.172108052259574,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Bhopal|168": {
-    "mae": 26.313092295328772,
+    "mae": 25.68227792107814,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Patna|24": {
-    "mae": 26.207891449690567,
+    "mae": 26.550122897364513,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1782,7 +1782,7 @@
     }
   },
   "Patna|48": {
-    "mae": 31.62160673875075,
+    "mae": 39.643332966549295,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1793,7 +1793,7 @@
     }
   },
   "Patna|72": {
-    "mae": 35.04737985928853,
+    "mae": 36.481043550313025,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1804,7 +1804,7 @@
     }
   },
   "Patna|96": {
-    "mae": 36.757946470335085,
+    "mae": 35.79747663661412,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1815,7 +1815,7 @@
     }
   },
   "Patna|120": {
-    "mae": 35.42932404578632,
+    "mae": 35.11014048258463,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1826,7 +1826,7 @@
     }
   },
   "Patna|144": {
-    "mae": 34.394695511559945,
+    "mae": 35.9732585033472,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1837,7 +1837,7 @@
     }
   },
   "Patna|168": {
-    "mae": 36.911169438274364,
+    "mae": 39.89212510801265,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1848,29 +1848,29 @@
     }
   },
   "Ludhiana|24": {
-    "mae": 37.18721403418398,
+    "mae": 32.92708605598001,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
+      "n_estimators": 800,
       "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Ludhiana|48": {
-    "mae": 34.341488782893975,
+    "mae": 36.774038081639254,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
+      "n_estimators": 800,
       "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Ludhiana|72": {
-    "mae": 44.31683357783726,
+    "mae": 41.724202099332736,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1881,7 +1881,7 @@
     }
   },
   "Ludhiana|96": {
-    "mae": 38.4170365387971,
+    "mae": 37.7901134992327,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1892,18 +1892,18 @@
     }
   },
   "Ludhiana|120": {
-    "mae": 39.042673918847946,
+    "mae": 39.765241864083826,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ludhiana|144": {
-    "mae": 40.67474342508519,
+    "mae": 39.26555573394334,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -1914,18 +1914,18 @@
     }
   },
   "Ludhiana|168": {
-    "mae": 37.490502470987714,
+    "mae": 61.785096647301486,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Agra|24": {
-    "mae": 30.42835069583658,
+    "mae": 29.544624888529633,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1936,7 +1936,7 @@
     }
   },
   "Agra|48": {
-    "mae": 34.982966112667285,
+    "mae": 36.304852677466165,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1947,18 +1947,7 @@
     }
   },
   "Agra|72": {
-    "mae": 37.379271747952416,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Agra|96": {
-    "mae": 38.46438933134795,
+    "mae": 31.809917387273423,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -1968,8 +1957,8 @@
       "n_jobs": -1
     }
   },
-  "Agra|120": {
-    "mae": 39.83164420689701,
+  "Agra|96": {
+    "mae": 29.687270703996933,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -1979,30 +1968,41 @@
       "n_jobs": -1
     }
   },
+  "Agra|120": {
+    "mae": 32.48041981225727,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Agra|144": {
-    "mae": 37.01664048864486,
+    "mae": 35.708425169129306,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Agra|168": {
-    "mae": 36.54922368336309,
+    "mae": 40.027211705866776,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Nashik|24": {
-    "mae": 16.634265339868307,
+    "mae": 18.242049526160873,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2013,29 +2013,29 @@
     }
   },
   "Nashik|48": {
-    "mae": 28.08980175199963,
+    "mae": 28.28391047145422,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Nashik|72": {
-    "mae": 29.38554664130683,
+    "mae": 32.90820678710938,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Nashik|96": {
-    "mae": 30.955524382346347,
+    "mae": 33.15091280443916,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2046,7 +2046,7 @@
     }
   },
   "Nashik|120": {
-    "mae": 32.51198535675698,
+    "mae": 35.206793579986126,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2057,18 +2057,18 @@
     }
   },
   "Nashik|144": {
-    "mae": 29.898720910944085,
+    "mae": 29.56663273402623,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Nashik|168": {
-    "mae": 29.23015971713596,
+    "mae": 25.964326615767042,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2079,29 +2079,29 @@
     }
   },
   "Vadodara|24": {
-    "mae": 21.025437918296653,
+    "mae": 17.389307038122865,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Vadodara|48": {
-    "mae": 25.98648771026431,
+    "mae": 27.44396452567947,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
+      "n_estimators": 800,
       "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Vadodara|72": {
-    "mae": 28.25426729293097,
+    "mae": 29.2069673792161,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2112,7 +2112,7 @@
     }
   },
   "Vadodara|96": {
-    "mae": 24.69909235407282,
+    "mae": 23.925069479806083,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2123,7 +2123,7 @@
     }
   },
   "Vadodara|120": {
-    "mae": 23.43788747182425,
+    "mae": 24.051422298913714,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2134,7 +2134,7 @@
     }
   },
   "Vadodara|144": {
-    "mae": 26.57440599714007,
+    "mae": 25.224522926219993,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2145,7 +2145,7 @@
     }
   },
   "Vadodara|168": {
-    "mae": 27.95014574951921,
+    "mae": 23.240553421598833,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2156,18 +2156,18 @@
     }
   },
   "Surat|24": {
-    "mae": 18.258878051035502,
+    "mae": 18.24787857270577,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Surat|48": {
-    "mae": 25.343912937527612,
+    "mae": 25.9051188136633,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2178,7 +2178,7 @@
     }
   },
   "Surat|72": {
-    "mae": 26.04106141511384,
+    "mae": 25.062353354317803,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -2189,18 +2189,18 @@
     }
   },
   "Surat|96": {
-    "mae": 27.115852821557542,
+    "mae": 26.317232960668104,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Surat|120": {
-    "mae": 28.200374758642134,
+    "mae": 29.518915086829146,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2211,18 +2211,18 @@
     }
   },
   "Surat|144": {
-    "mae": 25.16427356743374,
+    "mae": 23.983783924336333,
     "params": {
-      "n_estimators": 800,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
       "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Surat|168": {
-    "mae": 29.672019426322276,
+    "mae": 21.642351073323805,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2233,7 +2233,7 @@
     }
   },
   "Rajkot|24": {
-    "mae": 12.924133103893649,
+    "mae": 15.21270530337379,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2244,18 +2244,18 @@
     }
   },
   "Rajkot|48": {
-    "mae": 15.466876324535122,
+    "mae": 18.342491382007868,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Rajkot|72": {
-    "mae": 15.550868406749908,
+    "mae": 17.99466845374607,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2266,7 +2266,18 @@
     }
   },
   "Rajkot|96": {
-    "mae": 15.968595762510557,
+    "mae": 16.18886646379743,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
+  "Rajkot|120": {
+    "mae": 15.85171777133284,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2276,19 +2287,8 @@
       "n_jobs": -1
     }
   },
-  "Rajkot|120": {
-    "mae": 16.959470466544623,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Rajkot|144": {
-    "mae": 19.694689677044252,
+    "mae": 16.66402760381284,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2299,18 +2299,18 @@
     }
   },
   "Rajkot|168": {
-    "mae": 17.17717223840257,
+    "mae": 16.02440725610138,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Varanasi|24": {
-    "mae": 19.689372342912332,
+    "mae": 20.62240594568387,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2321,7 +2321,7 @@
     }
   },
   "Varanasi|48": {
-    "mae": 28.071137603218034,
+    "mae": 34.46600419171471,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2332,18 +2332,18 @@
     }
   },
   "Varanasi|72": {
-    "mae": 31.58920184998285,
+    "mae": 35.727389177594866,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Varanasi|96": {
-    "mae": 35.26916230347779,
+    "mae": 33.74530385773757,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2354,7 +2354,7 @@
     }
   },
   "Varanasi|120": {
-    "mae": 39.660246816214475,
+    "mae": 38.92317530977554,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2365,7 +2365,7 @@
     }
   },
   "Varanasi|144": {
-    "mae": 39.59618593813076,
+    "mae": 36.20491020714229,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2376,7 +2376,7 @@
     }
   },
   "Varanasi|168": {
-    "mae": 38.79954943510653,
+    "mae": 37.09410363697936,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2387,7 +2387,7 @@
     }
   },
   "Amritsar|24": {
-    "mae": 30.77991313934326,
+    "mae": 27.09763131155095,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2398,7 +2398,18 @@
     }
   },
   "Amritsar|48": {
-    "mae": 41.218960644604564,
+    "mae": 38.65737777580283,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
+  "Amritsar|72": {
+    "mae": 41.59560782732282,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2408,30 +2419,19 @@
       "n_jobs": -1
     }
   },
-  "Amritsar|72": {
-    "mae": 44.6759503275246,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Amritsar|96": {
-    "mae": 45.073379743860116,
+    "mae": 39.47101795152686,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Amritsar|120": {
-    "mae": 49.139846207320325,
+    "mae": 40.52136590487715,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -2442,7 +2442,7 @@
     }
   },
   "Amritsar|144": {
-    "mae": 46.32715451275861,
+    "mae": 43.59565362068376,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2453,40 +2453,7 @@
     }
   },
   "Amritsar|168": {
-    "mae": 41.64558895027898,
-    "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
-      "n_jobs": -1
-    }
-  },
-  "Chandigarh|24": {
-    "mae": 21.21147036580644,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Chandigarh|48": {
-    "mae": 30.178164059775213,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Chandigarh|72": {
-    "mae": 31.371077858864727,
+    "mae": 41.41253003430856,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2496,8 +2463,41 @@
       "n_jobs": -1
     }
   },
+  "Chandigarh|24": {
+    "mae": 18.349113236548195,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Chandigarh|48": {
+    "mae": 28.042498463746842,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Chandigarh|72": {
+    "mae": 26.812116764613556,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Chandigarh|96": {
-    "mae": 31.23482483463345,
+    "mae": 26.469349920338594,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2508,7 +2508,18 @@
     }
   },
   "Chandigarh|120": {
-    "mae": 29.192386815033423,
+    "mae": 27.912447553993996,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Chandigarh|144": {
+    "mae": 29.09948097874054,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2518,19 +2529,8 @@
       "n_jobs": -1
     }
   },
-  "Chandigarh|144": {
-    "mae": 28.720120169048663,
-    "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
-      "n_jobs": -1
-    }
-  },
   "Chandigarh|168": {
-    "mae": 27.413562774658203,
+    "mae": 23.65175069322334,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2541,51 +2541,51 @@
     }
   },
   "Guwahati|24": {
-    "mae": 16.619701184135728,
+    "mae": 13.602206378156732,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Guwahati|48": {
-    "mae": 24.1350568602071,
+    "mae": 18.620783023028302,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Guwahati|72": {
-    "mae": 20.625713221232097,
+    "mae": 20.776783209954715,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Guwahati|96": {
-    "mae": 22.6049146543394,
+    "mae": 20.20206153651646,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Guwahati|120": {
-    "mae": 24.542115871279623,
+    "mae": 20.638625296230977,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -2596,18 +2596,18 @@
     }
   },
   "Guwahati|144": {
-    "mae": 24.922626135921767,
+    "mae": 23.16382063050201,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Guwahati|168": {
-    "mae": 25.017038017694205,
+    "mae": 23.74700083385056,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2618,7 +2618,7 @@
     }
   },
   "Bhubaneswar|24": {
-    "mae": 24.50062653438087,
+    "mae": 23.910032078932648,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2629,29 +2629,7 @@
     }
   },
   "Bhubaneswar|48": {
-    "mae": 40.85937237034183,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Bhubaneswar|72": {
-    "mae": 46.047968251364566,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Bhubaneswar|96": {
-    "mae": 45.74804788308817,
+    "mae": 39.643668866224694,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2661,8 +2639,30 @@
       "n_jobs": -1
     }
   },
+  "Bhubaneswar|72": {
+    "mae": 41.25181471092505,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Bhubaneswar|96": {
+    "mae": 40.72108224705288,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Bhubaneswar|120": {
-    "mae": 39.53443092046548,
+    "mae": 37.54662787119547,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2673,7 +2673,7 @@
     }
   },
   "Bhubaneswar|144": {
-    "mae": 36.97390630194481,
+    "mae": 38.763761138916024,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2684,7 +2684,7 @@
     }
   },
   "Bhubaneswar|168": {
-    "mae": 41.417981925917545,
+    "mae": 40.10090995321469,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2695,7 +2695,7 @@
     }
   },
   "Coimbatore|24": {
-    "mae": 13.054315060254766,
+    "mae": 13.270109895764946,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2706,62 +2706,62 @@
     }
   },
   "Coimbatore|48": {
-    "mae": 19.609149914803588,
+    "mae": 21.67057104836048,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Coimbatore|72": {
-    "mae": 21.55972814105806,
+    "mae": 23.214625929705484,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Coimbatore|96": {
-    "mae": 24.02679914182371,
+    "mae": 23.36295443289621,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Coimbatore|120": {
-    "mae": 25.422777236984572,
+    "mae": 24.057898014989387,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Coimbatore|144": {
-    "mae": 25.54318329367594,
+    "mae": 25.20237856215325,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Coimbatore|168": {
-    "mae": 26.556664519514772,
+    "mae": 24.137642858744364,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2772,62 +2772,73 @@
     }
   },
   "Kochi|24": {
-    "mae": 20.626710443133135,
+    "mae": 20.045572207154347,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kochi|48": {
-    "mae": 26.081594972779765,
+    "mae": 29.340337051606515,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kochi|72": {
-    "mae": 27.485807620911366,
+    "mae": 31.15866718454334,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kochi|96": {
-    "mae": 30.749019077518682,
+    "mae": 31.420472985403883,
     "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kochi|120": {
-    "mae": 34.4358686694926,
+    "mae": 30.109871982706004,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Kochi|144": {
-    "mae": 34.852462536658194,
+    "mae": 27.508425399116852,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Kochi|168": {
+    "mae": 25.639160423167596,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2837,8 +2848,41 @@
       "n_jobs": -1
     }
   },
-  "Kochi|168": {
-    "mae": 34.15824046690771,
+  "Thiruvananthapuram|24": {
+    "mae": 20.897126793659908,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Thiruvananthapuram|48": {
+    "mae": 26.82708235678524,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Thiruvananthapuram|72": {
+    "mae": 26.86533847481864,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Thiruvananthapuram|96": {
+    "mae": 27.09459867148564,
     "params": {
       "n_estimators": 800,
       "max_depth": 4,
@@ -2848,52 +2892,8 @@
       "n_jobs": -1
     }
   },
-  "Thiruvananthapuram|24": {
-    "mae": 17.337285361205332,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Thiruvananthapuram|48": {
-    "mae": 25.970175881612867,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Thiruvananthapuram|72": {
-    "mae": 27.444380883340006,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Thiruvananthapuram|96": {
-    "mae": 26.00590430314448,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Thiruvananthapuram|120": {
-    "mae": 30.699526448815067,
+    "mae": 24.43663410794908,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2904,51 +2904,62 @@
     }
   },
   "Thiruvananthapuram|144": {
-    "mae": 31.758622758081355,
+    "mae": 26.441112536105056,
     "params": {
       "n_estimators": 500,
-      "max_depth": 6,
       "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Thiruvananthapuram|168": {
-    "mae": 32.823880167360656,
+    "mae": 28.46413652078847,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Visakhapatnam|24": {
-    "mae": 22.094485328204474,
+    "mae": 19.717971968450463,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Visakhapatnam|48": {
-    "mae": 40.013912374733465,
+    "mae": 33.16274891598124,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Visakhapatnam|72": {
-    "mae": 39.51816762742542,
+    "mae": 34.17966818012529,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Visakhapatnam|96": {
+    "mae": 31.702393866402765,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -2958,19 +2969,8 @@
       "n_jobs": -1
     }
   },
-  "Visakhapatnam|96": {
-    "mae": 39.743148970961926,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Visakhapatnam|120": {
-    "mae": 38.210879405963816,
+    "mae": 30.20352303515906,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2981,7 +2981,7 @@
     }
   },
   "Visakhapatnam|144": {
-    "mae": 38.85951106294673,
+    "mae": 32.39427893818289,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -2992,7 +2992,7 @@
     }
   },
   "Visakhapatnam|168": {
-    "mae": 37.840822678548435,
+    "mae": 30.00061501594743,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3003,29 +3003,29 @@
     }
   },
   "Vijayawada|24": {
-    "mae": 28.769121661144265,
+    "mae": 29.29935894818373,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Vijayawada|48": {
-    "mae": 43.20191226936656,
+    "mae": 39.04882341552388,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Vijayawada|72": {
-    "mae": 45.884272266569596,
+    "mae": 38.172438539777474,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3036,40 +3036,7 @@
     }
   },
   "Vijayawada|96": {
-    "mae": 43.12352413143124,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Vijayawada|120": {
-    "mae": 43.66594563279627,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Vijayawada|144": {
-    "mae": 41.97905219405618,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Vijayawada|168": {
-    "mae": 39.041669576445976,
+    "mae": 37.4089615788953,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -3079,8 +3046,41 @@
       "n_jobs": -1
     }
   },
+  "Vijayawada|120": {
+    "mae": 36.864477178601256,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Vijayawada|144": {
+    "mae": 35.267387623689615,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Vijayawada|168": {
+    "mae": 32.608693659270614,
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "n_jobs": -1
+    }
+  },
   "Ranchi|24": {
-    "mae": 21.241014712157487,
+    "mae": 21.664351363409132,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3091,7 +3091,7 @@
     }
   },
   "Ranchi|48": {
-    "mae": 24.790807757857284,
+    "mae": 28.216750827843033,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3102,51 +3102,51 @@
     }
   },
   "Ranchi|72": {
-    "mae": 28.010184567315235,
+    "mae": 29.437513849620437,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ranchi|96": {
-    "mae": 27.9961262929189,
+    "mae": 31.82221153913225,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ranchi|120": {
-    "mae": 28.879324096495292,
+    "mae": 33.322712979371516,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Ranchi|144": {
-    "mae": 31.125593019618815,
+    "mae": 32.326578404523325,
     "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Ranchi|168": {
-    "mae": 32.56776906346982,
+    "mae": 34.36519662173079,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3157,7 +3157,7 @@
     }
   },
   "Jamshedpur|24": {
-    "mae": 21.953382023338698,
+    "mae": 22.47441357524455,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3168,18 +3168,18 @@
     }
   },
   "Jamshedpur|48": {
-    "mae": 29.855433914365147,
+    "mae": 34.15204595861301,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Jamshedpur|72": {
-    "mae": 33.18784980319795,
+    "mae": 35.6682832301845,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3190,7 +3190,40 @@
     }
   },
   "Jamshedpur|96": {
-    "mae": 33.929451735671215,
+    "mae": 33.301506700788224,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Jamshedpur|120": {
+    "mae": 35.973275559524005,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Jamshedpur|144": {
+    "mae": 42.55598979120669,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Jamshedpur|168": {
+    "mae": 45.55803076074005,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -3200,52 +3233,19 @@
       "n_jobs": -1
     }
   },
-  "Jamshedpur|120": {
-    "mae": 32.70643071753741,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Jamshedpur|144": {
-    "mae": 36.56719908786762,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Jamshedpur|168": {
-    "mae": 36.040637281921015,
-    "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Dehradun|24": {
-    "mae": 18.932776899142,
+    "mae": 16.156402946920956,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Dehradun|48": {
-    "mae": 27.27708445893237,
+    "mae": 24.51848361592897,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3256,7 +3256,7 @@
     }
   },
   "Dehradun|72": {
-    "mae": 29.14455965587071,
+    "mae": 25.50436118668943,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3267,18 +3267,18 @@
     }
   },
   "Dehradun|96": {
-    "mae": 27.898014934642895,
+    "mae": 27.420599814278738,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
+      "n_estimators": 800,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
       "n_jobs": -1
     }
   },
   "Dehradun|120": {
-    "mae": 32.188440420836486,
+    "mae": 28.726415559615212,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3289,29 +3289,7 @@
     }
   },
   "Dehradun|144": {
-    "mae": 33.765530235499234,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Dehradun|168": {
-    "mae": 30.25948679403293,
-    "params": {
-      "n_estimators": 800,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "subsample": 0.9,
-      "colsample_bytree": 0.9,
-      "n_jobs": -1
-    }
-  },
-  "Shimla|24": {
-    "mae": 15.015712610880536,
+    "mae": 28.475096119314003,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3321,8 +3299,30 @@
       "n_jobs": -1
     }
   },
+  "Dehradun|168": {
+    "mae": 28.177189066806267,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Shimla|24": {
+    "mae": 14.708226017481843,
+    "params": {
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Shimla|48": {
-    "mae": 23.529792831466718,
+    "mae": 21.092237436872704,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3333,7 +3333,7 @@
     }
   },
   "Shimla|72": {
-    "mae": 23.54697224596836,
+    "mae": 21.02696558271136,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3344,7 +3344,7 @@
     }
   },
   "Shimla|96": {
-    "mae": 21.437424538563086,
+    "mae": 20.550440327874547,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3355,7 +3355,7 @@
     }
   },
   "Shimla|120": {
-    "mae": 20.4472649790758,
+    "mae": 18.20525600930919,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3366,7 +3366,7 @@
     }
   },
   "Shimla|144": {
-    "mae": 22.748525348710423,
+    "mae": 18.216105812006028,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3377,7 +3377,7 @@
     }
   },
   "Shimla|168": {
-    "mae": 22.66355293487834,
+    "mae": 18.55590094065736,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3388,18 +3388,18 @@
     }
   },
   "Srinagar|24": {
-    "mae": 22.375078001050305,
+    "mae": 19.146639993277585,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Srinagar|48": {
-    "mae": 29.049709554818957,
+    "mae": 26.080724263795666,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3410,7 +3410,7 @@
     }
   },
   "Srinagar|72": {
-    "mae": 29.458029492696124,
+    "mae": 23.22265716206926,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3421,7 +3421,7 @@
     }
   },
   "Srinagar|96": {
-    "mae": 26.68612725885065,
+    "mae": 22.275080453055246,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3432,29 +3432,29 @@
     }
   },
   "Srinagar|120": {
-    "mae": 28.72281197262675,
+    "mae": 25.91884683192462,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Srinagar|144": {
-    "mae": 30.69798587926615,
+    "mae": 28.638944290824554,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Srinagar|168": {
-    "mae": 29.95856577867379,
+    "mae": 31.644333891131787,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3465,18 +3465,18 @@
     }
   },
   "Jodhpur|24": {
-    "mae": 13.491364744751333,
+    "mae": 15.838179546110435,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Jodhpur|48": {
-    "mae": 19.84652473856006,
+    "mae": 20.80468974368673,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3487,7 +3487,7 @@
     }
   },
   "Jodhpur|72": {
-    "mae": 21.435269939331782,
+    "mae": 24.067836988411273,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3498,7 +3498,7 @@
     }
   },
   "Jodhpur|96": {
-    "mae": 21.641829580587665,
+    "mae": 23.758842230660573,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3509,7 +3509,18 @@
     }
   },
   "Jodhpur|120": {
-    "mae": 21.233055541162408,
+    "mae": 24.547177391490713,
+    "params": {
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
+  "Jodhpur|144": {
+    "mae": 24.451673035552535,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
@@ -3519,19 +3530,8 @@
       "n_jobs": -1
     }
   },
-  "Jodhpur|144": {
-    "mae": 19.376325926157477,
-    "params": {
-      "n_estimators": 500,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
   "Jodhpur|168": {
-    "mae": 20.519448808073268,
+    "mae": 26.319092246186283,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3542,29 +3542,18 @@
     }
   },
   "Gwalior|24": {
-    "mae": 25.10269429494908,
+    "mae": 30.445963434812406,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Gwalior|48": {
-    "mae": 31.983095130694686,
-    "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
-      "subsample": 0.8,
-      "colsample_bytree": 0.8,
-      "n_jobs": -1
-    }
-  },
-  "Gwalior|72": {
-    "mae": 32.086466303325835,
+    "mae": 38.669964315924844,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3574,8 +3563,19 @@
       "n_jobs": -1
     }
   },
+  "Gwalior|72": {
+    "mae": 35.67624629725815,
+    "params": {
+      "n_estimators": 500,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_jobs": -1
+    }
+  },
   "Gwalior|96": {
-    "mae": 28.595585914130687,
+    "mae": 33.57500209699358,
     "params": {
       "n_estimators": 500,
       "max_depth": 6,
@@ -3586,29 +3586,29 @@
     }
   },
   "Gwalior|120": {
-    "mae": 29.69139872663331,
+    "mae": 34.594518087102074,
     "params": {
-      "n_estimators": 300,
-      "max_depth": 3,
-      "learning_rate": 0.05,
+      "n_estimators": 500,
+      "max_depth": 6,
+      "learning_rate": 0.03,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Gwalior|144": {
-    "mae": 36.760567228554955,
+    "mae": 39.0466088336447,
     "params": {
       "n_estimators": 500,
+      "max_depth": 6,
       "learning_rate": 0.03,
-      "max_depth": 4,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Gwalior|168": {
-    "mae": 35.4448759067278,
+    "mae": 37.59222805812824,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3619,7 +3619,7 @@
     }
   },
   "Raipur|24": {
-    "mae": 15.33895305734226,
+    "mae": 15.134617495069318,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3630,40 +3630,40 @@
     }
   },
   "Raipur|48": {
-    "mae": 21.246096977820763,
+    "mae": 20.880146699287522,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Raipur|72": {
-    "mae": 27.12018301373437,
+    "mae": 27.316474482290467,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Raipur|96": {
-    "mae": 26.657517318038252,
+    "mae": 25.950322311401372,
     "params": {
-      "n_estimators": 500,
-      "learning_rate": 0.03,
-      "max_depth": 4,
+      "n_estimators": 300,
+      "max_depth": 3,
+      "learning_rate": 0.05,
       "subsample": 0.8,
       "colsample_bytree": 0.8,
       "n_jobs": -1
     }
   },
   "Raipur|120": {
-    "mae": 27.695638696952887,
+    "mae": 28.81281160815009,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3674,7 +3674,7 @@
     }
   },
   "Raipur|144": {
-    "mae": 31.44128673518683,
+    "mae": 27.19997932765795,
     "params": {
       "n_estimators": 300,
       "max_depth": 3,
@@ -3685,7 +3685,7 @@
     }
   },
   "Raipur|168": {
-    "mae": 27.55044823394963,
+    "mae": 28.303503119910765,
     "params": {
       "n_estimators": 500,
       "learning_rate": 0.03,
